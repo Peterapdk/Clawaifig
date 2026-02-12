@@ -1,0 +1,5 @@
+{
+  "name": "OpenClaw Manager",
+  "description": "A sleek, cyberpunk-themed dashboard for configuring and managing local OpenClaw AI agent instances with node-based automation and visual hub management.",
+  "requestFramePermissions": []
+}
